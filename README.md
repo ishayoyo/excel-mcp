@@ -15,7 +15,7 @@ Then add to your MCP client:
 **Claude Code:**
 ```bash
 claude mcp remove excel-csv  # if previously added
-claude mcp add excel-csv --transport stdio excel-csv-mcp-server
+claude mcp add --transport stdio excel-csv -- excel-csv-mcp-server
 ```
 
 **Claude Desktop / Cursor** — add to your MCP config (`claude_desktop_config.json` or Cursor's `mcp.json`):
@@ -35,7 +35,7 @@ No global install needed — runs directly:
 
 **Claude Code:**
 ```bash
-claude mcp add excel-csv stdio npx -- excel-csv-mcp-server
+claude mcp add --transport stdio excel-csv -- npx -y excel-csv-mcp-server
 ```
 
 **Claude Desktop / Cursor:**
@@ -61,7 +61,7 @@ npm run build
 
 **Claude Code:**
 ```bash
-claude mcp add excel-csv stdio node /path/to/excel-mcp/dist/index.js
+claude mcp add --transport stdio excel-csv -- node /path/to/excel-mcp/dist/index.js
 ```
 
 **Claude Desktop / Cursor:**

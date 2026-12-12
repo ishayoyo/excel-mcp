@@ -114,7 +114,7 @@ export async function readFileContentWithWarnings(filePath: string, sheet?: stri
     worksheet.eachRow((row, rowNumber) => {
       const rowData: any[] = new Array(colCount).fill('');
       row.eachCell({ includeEmpty: false }, (cell, colNumber) => {
-        rowData[colNumber - 1] = cell.value || '';
+        rowData[colNumber - 1] = cell.value ?? '';
       });
       data.push(rowData);
     });
